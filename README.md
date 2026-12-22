@@ -56,8 +56,6 @@ Proyek individu yang mengintegrasikan empat tahap pemasaran, yaitu *market intel
 | `Dashboard_Workbook_UAS_...21S25049.xlsx` | Dashboard dan workbook: sumber, indikator, definisi & rumus KPI, asumsi, harga & BEP, skenario, kapasitas & persediaan, uji A/B, segmentasi, register risiko |
 | `PPT_UAS_...21S25049.pptx` | Slide presentasi untuk video demonstrasi |
 | `kode_analisis_kopi_dalan.py` | Kode analisis yang menghitung ulang semua angka utama proyek |
-| Naskah video (`.docx`) | Naskah demonstrasi 40–50 menit |
-| Draft LinkedIn (`.docx`) | Draft unggahan LinkedIn (privat sampai disetujui dosen) |
 
 Tiga aset komunikasi (artikel edukatif, naskah video ±60 detik, dan email penawaran B2B) ada di **Lampiran A** laporan. Memo pengendalian satu halaman ada di **Bab 5.5** laporan.
 
